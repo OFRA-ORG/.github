@@ -1,6 +1,6 @@
 <!--
 OFRA canonical pull request template, at tech-docs/.github/PULL_REQUEST_TEMPLATE.md.
-Propagated and adapted by other repos, used by both AI and humans.
+Used unchanged in every OFRA repository, by both AI and humans.
 See tech-docs/dev/github.md.
 -->
 
